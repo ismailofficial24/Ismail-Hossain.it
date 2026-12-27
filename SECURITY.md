@@ -1,21 +1,24 @@
 # Security Policy
 
-## Supported Versions
+This repository contains a public, static personal portfolio hosted with GitHub Pages. It does not provide an authenticated application or a server-side API.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Reporting a vulnerability
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Please report suspected security issues privately by emailing **ismailhossainofficial.bd@gmail.com** with the subject line **Portfolio Security Report**.
 
-## Reporting a Vulnerability
+Please include:
+- The affected page or file.
+- A concise description and potential impact.
+- Reproduction steps or a proof of concept that does not access, modify, or disrupt other people's data.
 
-Use this section to tell people how to report a vulnerability.
+Please do not publish details of an unpatched issue or include passwords, access tokens, personal data, or other secrets in a report.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+I will acknowledge reports as soon as practical and provide updates while investigating. Please allow reasonable time for investigation and remediation before public disclosure.
+
+## Scope
+
+The public website and source code in this repository are in scope. Social-media accounts, third-party services, GitHub infrastructure, denial-of-service testing, and attacks against other users are out of scope.
+
+## Supported versions
+
+The current version deployed from the `main` branch is supported. There are no separately versioned releases.
