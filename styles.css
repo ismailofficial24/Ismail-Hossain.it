@@ -9,3 +9,8 @@
 @media(max-width:600px){.credentials-grid,.certification-grid,.community-grid,.language-row{grid-template-columns:1fr}.experience-card{padding:22px}.contact-details{flex-direction:column;gap:10px}.skills-cloud .tag-list span{font-size:9px}}
 
 .profile-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:center 24%;border-radius:145px 145px 10px 10px;}
+
+
+/* Circular photo avatar for header and footer brand marks */
+.brand-mark{border-radius:50%;overflow:hidden;}
+.brand-mark img{width:100%;height:100%;object-fit:cover;object-position:center 38%;border-radius:50%;}
