@@ -14,3 +14,24 @@
 /* Circular photo avatar for header and footer brand marks */
 .brand-mark{border-radius:50%;overflow:hidden;}
 .brand-mark img{width:100%;height:100%;object-fit:cover;object-position:center 38%;border-radius:50%;}
+
+/* Light theme */
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f7fc;--panel:#fff;--panel-2:#eaf0f8;--text:#172238;--muted:#58677f;--line:rgba(37,55,85,.16);--accent:#6554c8;--mint:#087e70}
+:root[data-theme="light"] .site-header{background:rgba(244,247,252,.92)}
+:root[data-theme="light"] .section-alt{background:linear-gradient(180deg,#eaf0f8,#f0f4fa)}
+:root[data-theme="light"] .expertise-card,:root[data-theme="light"] .experience-card,:root[data-theme="light"] .community-card{background:rgba(255,255,255,.9)}
+:root[data-theme="light"] .floating-card{background:rgba(255,255,255,.96);box-shadow:0 16px 45px #24334b1c}
+:root[data-theme="light"] .tag-list span{background:#e8edf6;color:#34445f}
+:root[data-theme="light"] .certification-grid span{background:#fff;color:#34445f}
+:root[data-theme="light"] .contact-panel{background:linear-gradient(115deg,#e4e9fb,#e2f2ef)}
+:root[data-theme="light"] .contact-details a{color:#263651}
+:root[data-theme="light"] .credential-item>p{color:#43536c}
+:root[data-theme="light"] .button-primary{background:#172238;color:#fff}
+:root[data-theme="light"] .button-primary span{color:#83dfca}
+:root[data-theme="light"] .nav-links{color:#58677f;background:var(--bg)}
+:root[data-theme="light"] .nav-links .nav-cta{color:var(--text)}
+:root[data-theme="light"] .menu-toggle span{background:var(--text)}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:7px;background:transparent;color:var(--text);font:600 11px var(--font-body);cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s}
+.theme-toggle:hover{border-color:var(--mint);background:rgba(120,224,194,.08)}
+.theme-icon{font-size:15px;line-height:1}
+@media(max-width:800px){.nav-links{gap:20px}.theme-toggle{align-self:center}}
