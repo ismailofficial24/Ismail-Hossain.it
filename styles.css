@@ -49,3 +49,15 @@
 .featured-expertise-content p{font-size:12px;line-height:1.75;color:var(--muted);margin:0 0 17px}
 @media(max-width:800px){.featured-expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.featured-expertise-grid{grid-template-columns:1fr}.featured-expertise-card>img{height:205px}.featured-expertise-content{padding:20px}}
+
+
+/* Custom artwork for Platforms, Tools & Operational Skills */
+.expertise-card{overflow:hidden;padding:0;min-height:0}
+.expertise-card .expertise-image{display:block;width:100%;height:164px;object-fit:cover;border-bottom:1px solid var(--line);background:var(--panel-2)}
+.expertise-card .card-number{top:181px;right:20px;z-index:1}
+.expertise-card .expertise-icon{display:none}
+.expertise-card h3,.expertise-card p,.expertise-card .tag-list{margin-left:24px;margin-right:24px}
+.expertise-card h3{margin-top:22px}
+.expertise-card p{margin-bottom:17px}
+.expertise-card .tag-list{padding-bottom:24px}
+@media(max-width:600px){.expertise-card .expertise-image{height:190px}.expertise-card .card-number{top:207px}}
