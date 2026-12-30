@@ -35,3 +35,17 @@
 .theme-toggle:hover{border-color:var(--mint);background:rgba(120,224,194,.08)}
 .theme-icon{font-size:15px;line-height:1}
 @media(max-width:800px){.nav-links{gap:20px}.theme-toggle{align-self:center}}
+
+
+/* Featured areas of expertise with supplied project imagery */
+.featured-expertise-title{font:600 25px var(--font-display);letter-spacing:-.03em;margin:0 0 22px}
+.featured-expertise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin:0 0 48px}
+.featured-expertise-card{overflow:hidden;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;transition:transform .25s,border-color .25s}
+.featured-expertise-card:hover{transform:translateY(-4px);border-color:rgba(155,140,255,.5)}
+.featured-expertise-card>img{display:block;width:100%;height:190px;object-fit:cover;background:var(--panel-2);border-bottom:1px solid var(--line)}
+.featured-expertise-content{position:relative;padding:22px}
+.featured-expertise-content .card-number{top:22px;right:20px}
+.featured-expertise-content h3{font:600 18px/1.35 var(--font-display);letter-spacing:-.025em;margin:0 28px 10px 0}
+.featured-expertise-content p{font-size:12px;line-height:1.75;color:var(--muted);margin:0 0 17px}
+@media(max-width:800px){.featured-expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.featured-expertise-grid{grid-template-columns:1fr}.featured-expertise-card>img{height:205px}.featured-expertise-content{padding:20px}}
